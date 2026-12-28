@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lironbarda17-max.github.io/printdrop/sitemap.xml
