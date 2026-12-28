@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wix Custom Product Photo Upload: Build a Photo Product with Text and Variants | PrintDrop</title>
+<meta name="description" content="Build a Wix custom product with photo upload, combining product variants, a text field for a name or date, and the customer&#x27;s cropped photo.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; frame-src https://www.youtube-nocookie.com; img-src 'self' data:; style-src 'self'; script-src 'none'; base-uri 'self'; form-action 'none'">
+<meta property="og:title" content="Wix Custom Product Photo Upload: Build a Photo Product with Text and Variants | PrintDrop">
+<meta property="og:description" content="Build a Wix custom product with photo upload, combining product variants, a text field for a name or date, and the customer&#x27;s cropped photo.">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-28">
+<link rel="canonical" href="https://lironbarda17-max.github.io/printdrop/blog/wix-custom-product-photo-upload/">
+<meta property="og:url" content="https://lironbarda17-max.github.io/printdrop/blog/wix-custom-product-photo-upload/">
+<meta property="og:image" content="https://lironbarda17-max.github.io/printdrop/assets/p8detail.webp">
+<link rel="icon" href="../../assets/logo.png" type="image/png">
+<link rel="stylesheet" href="../../styles.css?v=video-20261228">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Let Customers Upload & Crop Photos on Wix Stores | PrintDrop (Free Plan)",
+  "description": "PrintDrop adds a photo, logo and PDF upload box above Add to Cart on Wix Stores, with a live crop tool. Every order arrives with the cropped file and the original.",
+  "thumbnailUrl": [
+    "https://i.ytimg.com/vi/9tdododuS1w/hqdefault.jpg"
+  ],
+  "uploadDate": "2026-12-27T16:33:26-08:00",
+  "duration": "PT63S",
+  "contentUrl": "https://www.youtube.com/watch?v=9tdododuS1w",
+  "embedUrl": "https://www.youtube-nocookie.com/embed/9tdododuS1w"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I combine a Wix custom text field with a photo upload?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Use a Wix text box modifier for a name or caption and PrintDrop for the photo. The customer completes both on the product page before adding the item to the cart."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I charge extra for a custom photo product on Wix?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Wix product options can have different prices for different variants, while modifiers cannot have varied pricing. You can also create a separate personalized product with its own price."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can different custom products use different crop shapes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PrintDrop's Free plan uses one crop shape for the store, and that shape can be a circle. Premium lets you set a different crop shape for each product."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my custom product needs more than one photo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Free plan accepts one image or PDF per product, up to 5MB. Premium accepts up to 20 files, which is useful for collages or products printed on more than one side."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+ <div class="wrap nav">
+  <a class="brand" href="../../"><img src="../../assets/logo.png" width="36" height="36" alt="">PrintDrop</a>
+  <nav aria-label="Main">
+   <a href="../../#how">How it works</a>
+   <a href="../../#pricing">Pricing</a>
+   <a href="../../blog/">Blog</a>
+  </nav>
+  <a class="button small" href="https://www.wix.com/app-market/untitled-product-file-upload-test">Get PrintDrop</a>
+ </div>
+</header>
+<main id="main">
+<article class="wrap article">
+<p class="breadcrumb"><a href="../">← PrintDrop Blog</a></p>
+<p class="eyebrow">Guide</p>
+<h1>Wix Custom Product Photo Upload: Build a Photo Product with Text and Variants</h1>
+<p class="muted">By Liron Barda, PrintDrop developer · <time datetime="2026-12-28">December 28, 2026</time></p>
+<p>A Wix custom product photo upload is often only one part of the order. Think of a personalized mug: the customer chooses a color, adds a photo and types a name or a date. Each of those choices needs its own place on the product page, and all of them need to reach you together.</p>
+<p>This tutorial walks through building that kind of product. It uses a photo mug as an example, and the same approach works for photo keychains, ornaments, phone cases and framed prints. Disclosure: we built PrintDrop, the upload app used in this tutorial.</p>
+<div class="video-section article-video">
+<p><strong>Watch the 60-second demo</strong></p>
+<div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/9tdododuS1w" title="PrintDrop demo: let customers upload and crop photos on Wix Stores" width="900" height="506" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p class="video-fallback muted small-text"><a href="https://youtu.be/9tdododuS1w">Watch on YouTube</a></p>
+</div>
+<h2>Step 1: Sketch the finished product</h2>
+<p>Before opening your Wix dashboard, write a short specification for the product. For the example mug, it could look like this:</p>
+<ul>
+<li><strong>Mug color:</strong> white, black or red.</li>
+<li><strong>Photo:</strong> one picture supplied by the customer.</li>
+<li><strong>Caption:</strong> an optional short line of text printed below the picture.</li>
+</ul>
+<p>Then mark which parts change your cost or inventory. If each mug color is a separate item on your shelf, you need to track inventory by color. If the caption is included in the price, it doesn't need to create a separate variant.</p>
+
+<h2>Step 2: Create variants with Wix product options</h2>
+<p>Create the product in Wix Stores, or open an existing one. Add a product option for each choice that affects price or inventory, such as mug color. Use text choices or color swatches for the available values.</p>
+<p><a href="https://support.wix.com/en/article/wix-stores-about-product-options-and-modifiers">Wix's overview of product options and modifiers</a> explains the difference between the two. Product options support separate pricing, inventory and SKUs for each variant. Modifiers are for customizations that don't change the price or need separate inventory. Wix allows up to 6 product options and up to 10 modifiers per product.</p>
+<p>If you want to charge extra for personalization, use a product option for that charge. For example, you could offer "Plain mug" and "Photo mug" as choices with different prices. A simpler alternative is to sell the personalized mug as its own product at a single price, which avoids showing a photo upload to someone buying a plain mug.</p>
+
+<h2>Step 3: Add a custom text field for the caption</h2>
+<p>For the caption, use a Wix text box modifier. Following <a href="https://support.wix.com/en/article/wix-stores-adding-product-modifiers">Wix's guide to adding product modifiers</a>:</p>
+<ol>
+<li>Open the product and scroll to <strong>Modifiers</strong>.</li>
+<li>Click <strong>+Add Modifier</strong> and enter a modifier name for your own reference.</li>
+<li>Select <strong>Text box</strong> as the field type.</li>
+<li>Choose whether the field is required. Wix notes that new modifiers are optional by default as of October 2026.</li>
+<li>Enter the title customers will see, for example "Caption below your photo (optional)".</li>
+<li>Set the maximum number of characters and click <strong>Add</strong>.</li>
+</ol>
+<p>The native text box collects written text only. It doesn't let the customer attach a photo or choose how that photo is cropped.</p>
+
+<h2>Step 4: Add the customer's photo upload</h2>
+<p>Install <a href="https://www.wix.com/app-market/untitled-product-file-upload-test">PrintDrop</a> to add a photo upload box above Add to Cart. Keep the Wix options and modifiers you already created: they continue to collect the color and the caption, while PrintDrop collects the photo.</p>
+<ol>
+<li>Open PrintDrop in your dashboard and turn on <strong>Show the upload box</strong>.</li>
+<li>Select <strong>Only some products</strong> and choose the personalized product.</li>
+<li>Choose a crop shape that matches the photo area of your template. For a round ornament or keychain, choose a circle.</li>
+<li>Set a minimum image size appropriate to the print.</li>
+<li>Save your settings.</li>
+</ol>
+<p>The Free plan works on every product. Customers can upload one image or PDF up to 5MB and crop their image, including to a circle. The Free plan uses one crop shape across the store. If your mugs and your round ornaments need different shapes, Premium lets you set a crop shape for each product. Premium costs $6.99 per month or $59.88 per year ($4.99 per month billed yearly) and includes a 14-day free trial.</p>
+
+<h2>Step 5: Show customers how the parts fit together</h2>
+<p>Use a product image to illustrate the layout. A mockup with a sample photo and a sample caption tells the customer where each element will go. Label it as an example so nobody expects to receive that exact design.</p>
+<p>Then write the description in the same order as the controls on the page. For example:</p>
+<blockquote><p>Choose your mug color, enter an optional caption, and upload one photo. Adjust the crop so the main subject stays inside the frame. Your caption will be printed in our standard font below the photo.</p></blockquote>
+<p>Be clear about what the preview shows. The crop preview shows which part of the photo will be used. If you assemble the final design yourself, tell the customer whether they will receive a proof before production or whether you will print directly from the details they submitted.</p>
+
+<h2>Step 6: Test combinations, not just a single upload</h2>
+<p>Open the published product page and try several combinations:</p>
+<ul>
+<li>Each color, to confirm the upload box remains available.</li>
+<li>A caption at the maximum character length, and an order with no optional caption.</li>
+<li>A tall photo and a wide photo, to see how each one fits the crop.</li>
+<li>The same product added with different personalization, to check how the items appear in the cart.</li>
+<li>The page on a phone, where long labels and instructions take up more space.</li>
+</ul>
+<p>If you can place a test order, open it and assemble the design exactly as you would for a customer. Check that you can read the variant, the caption and the photo without guessing which details belong together.</p>
+
+<h2>Step 7: Prepare a production template</h2>
+<p>Create a reusable template for the product with a marked area for the photo and another for the caption. When an order arrives, download the cropped image from <strong>Orders with files</strong> in PrintDrop and place it in the template. Copy the caption from the Wix order exactly as the customer entered it, including capitalization.</p>
+<p>PrintDrop also keeps the photo from before cropping, which helps if the customer asks you to adjust the framing. </p>
+<p>For more general planning, read <a href="../sell-personalized-products-on-wix/">how to sell personalized products on Wix</a>. If an outside supplier prints your products, see <a href="../wix-print-on-demand-personalization/">Wix print on demand personalization</a>. You can find an overview of PrintDrop on our <a href="../../">home page</a>.</p>
+<h2>Frequently asked questions</h2>
+<h3>Can I combine a Wix custom text field with a photo upload?</h3><p>Yes. Use a Wix text box modifier for a name or caption and PrintDrop for the photo. The customer completes both on the product page before adding the item to the cart.</p>
+<h3>Can I charge extra for a custom photo product on Wix?</h3><p>Yes. Wix product options can have different prices for different variants, while modifiers cannot have varied pricing. You can also create a separate personalized product with its own price.</p>
+<h3>Can different custom products use different crop shapes?</h3><p>PrintDrop&#x27;s Free plan uses one crop shape for the store, and that shape can be a circle. Premium lets you set a different crop shape for each product.</p>
+<h3>What if my custom product needs more than one photo?</h3><p>The Free plan accepts one image or PDF per product, up to 5MB. Premium accepts up to 20 files, which is useful for collages or products printed on more than one side.</p>
+<h2>Related guides</h2>
+<ul><li><a href="../wix-stores-customer-photo-upload/">How to let customers upload photos on Wix Stores</a></li>
+<li><a href="../wix-product-file-upload-apps-compared-2026/">Wix product file upload apps compared: prices 2026</a></li>
+<li><a href="../sell-personalized-products-on-wix/">How to sell personalized products on Wix</a></li>
+<li><a href="../wix-customer-upload-image/">Wix Customer Upload Image: Choose and Set Up the Right Method</a></li>
+<li><a href="../wix-print-on-demand-personalization/">Wix Print on Demand Personalization: A Step-by-Step Fulfillment Guide</a></li>
+<li><a href="../../">PrintDrop home</a></li></ul>
+
+<aside class="card article-cta">
+<h2>Add photo uploads to your custom products</h2>
+<p>Combine your Wix product options and text fields with a customer photo upload from PrintDrop.</p>
+<a class="button" href="https://www.wix.com/app-market/untitled-product-file-upload-test">Install PrintDrop from the Wix App Market</a>
+</aside>
+</article>
+</main>
+<footer class="wrap footer">
+ <p><a href="../../">PrintDrop home</a> · <a href="../../blog/">Blog</a> · <a href="../../#pricing">Pricing</a></p>
+ <p>PrintDrop is an independent app and is not made by Wix. Wix is a trademark of Wix.com Ltd.</p>
+ <p>Support: <a href="mailto:lironb798@gmail.com">lironb798@gmail.com</a></p>
+ <p>This page does not add its own analytics or tracking cookies. The embedded YouTube video uses privacy-enhanced mode; YouTube may collect data when the video loads or plays. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+</footer>
+</body>
+</html>
